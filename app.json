@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "kamalig",
+    "name": "Kamalig",
     "slug": "kamalig",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -15,10 +15,23 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "android": {
+        "package": "com.kamalig.app",
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/adaptive-icon.png",
+          "backgroundColor": "#ffffff"
+        }
+      },
+      "package": "com.jiordesta.kamalig"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9c199969-d25d-4533-9201-34e0157d1929"
+      }
     }
   }
 }
